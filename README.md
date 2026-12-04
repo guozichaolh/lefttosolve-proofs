@@ -6,6 +6,9 @@ All files below passed `tools/oma.sh check` and were sent as one batch on 2026-1
 
 | Problem | Proof | Lease |
 | --- | --- | --- |
+| [arxiv-1811.05107](https://lefttosolve.com/p/arxiv-1811.05107) | [proofs/arxiv-1811.05107.lean](proofs/arxiv-1811.05107.lean) (2461 chars) | `564f7586-bc5f-4b1a-a730-207c879c8347` |
+| [arxiv-2208.14597](https://lefttosolve.com/p/arxiv-2208.14597) | [proofs/arxiv-2208.14597.lean](proofs/arxiv-2208.14597.lean) (3505 chars) | `ca0867ab-ec46-4e53-aa43-2bda69854113` |
+| [arxiv-2403.01531](https://lefttosolve.com/p/arxiv-2403.01531) | [proofs/arxiv-2403.01531.lean](proofs/arxiv-2403.01531.lean) (3368 chars) | `029eff90-4dc3-459c-9c1a-a737e4fc99a9` |
 
 ## Status
 
